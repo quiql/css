@@ -21,12 +21,14 @@ Modern web development is trapped in two extremes:
 
 ### 🌱 Philosophy: EgoDev vs. EcoDev (The Priority Pyramid)
 
-Modern frontend often practices **Ego Development (EgoDev)** — maximizing short-term developer convenience at the expense of bloated HTML, heavy runtime parsing, and drained user batteries. **Quiql CSS** is built on **Eco Development (EcoDev)**, inverting the traditional priority pyramid by the number of people affected:
+Quiql CSS contrasts **Ego Development (EgoDev)** — prioritizing developer convenience over bloated output and high resource usage — with **Eco Development (EcoDev)**. The EcoDev priority pyramid ranks impact by the scale of people affected:
 
-1. **The Environment (8+ Billion People):** Fewer uncacheable bytes over the wire and fewer server compression cycles mean lower data center energy and CO₂ emissions.
-2. **Users (Millions):** Lighter DOM in RAM, higher **INP** (*Interaction to Next Paint*) scores, and longer battery life on mobile devices.
-3. **The Business (Hundreds):** Faster Time-to-Market, lower CDN bills, and better SEO rankings via Core Web Vitals.
-4. **Developers (Units):** High coding speed and zero naming bureaucracy achieved through strict, predictable rules rather than HTML bloat.
+![EcoDev Priority Pyramid](./pyramid.svg)
+
+1. **The Environment (Global Scale — 8+ Billion People):** Reduces data center energy and CO₂ emissions through smaller payloads and fewer server compression cycles.
+2. **Users (Product Audience — Thousands to Millions):** Delivers a lighter DOM, improved **INP** (*Interaction to Next Paint*) scores, and better mobile battery life.
+3. **The Business (Company Staff & Owners — Dozens to Hundreds):** Lowers CDN and server costs, accelerates Time-to-Market, and boosts SEO via Core Web Vitals.
+4. **Developers (Team — A Few):** Provides high coding velocity through predictable rules without sacrificing downstream layers.
 
 ### Why Lightweight HTML Matters More Than Compression (The Runtime Overload)
 
@@ -53,7 +55,9 @@ Audit of a production e-commerce store page (`https://demo.laravelshopper.dev/st
 | **Pure Class Strings Weight** | **188 KB (44.6%)** | **30.9 KB** | **83.5% reduction in class bloat** |
 | **Average Class Length** | ~186 chars / tag | ~30 chars / tag | Clean, ultra-short markup |
 
-**The quiql-css Solution:** By enforcing short architectural tokens (aliases like `prCd_` and flat elements like `prCd_ttl`), the markup skeleton weighs up to **83% less than Tailwind** in class attribute footprint. The browser parses this lightweight DOM instantaneously without RAM overhead, while global **Beacons** (`ProductCard_`) preserve full code searchability (`Ctrl+F`).
+> *Methodology note: Tailwind metrics are measured directly from the live production DOM (1,030 elements). Quiql CSS figures are calculated using a conservative upper-bound average of **~30 characters per class attribute value** (accounting for complex component mixes, modifiers, and states, though typical child elements average 8–12 characters).*
+
+**The Quiql CSS Solution:** By enforcing short architectural tokens (aliases like `prCd_` and flat elements like `prCd_ttl`), the markup skeleton weighs up to **83% less than Tailwind** in class attribute footprint. The browser parses this lightweight DOM instantaneously without RAM overhead, while global **Beacons** (`ProductCard_`) preserve full code searchability (`Ctrl+F`).
 
 #### 2. The Duplicate Weight of SSR Hydration
 
@@ -61,20 +65,20 @@ If your stack uses **Next.js, Nuxt, Remix, or Astro**, your markup data is inher
 1. As a rendered HTML layout for the initial paint.
 2. Inside a hidden `<script>` tag as a massive JSON state object (`__NEXT_DATA__` or equivalent) for JavaScript hydration.
 
-When components are cluttered with long utility strings, this textual waste is **duplicated twice** in the payload. For large-scale apps, this multiplies into megabytes of pure overhead. The compact structural system of `quiql-css` slashes this footprint in both locations simultaneously.
+When components are cluttered with long utility strings, this textual waste is **duplicated twice** in the payload. For large-scale apps, this multiplies into megabytes of pure overhead. The compact structural system of Quiql CSS slashes this footprint in both locations simultaneously.
 
 #### 🌳🎁 The Safety Net & GreenIT: What if Compression Fails?
 
 Network compression frequently breaks or is intentionally disabled due to corporate proxy misconfigurations, legacy edge hosting, or strict fintech security policies (mitigating BREACH attacks).
 
-Without compression, networks choke on Tailwind HTML. With compression, servers waste millions of CPU cycles archiving data on-the-fly. `quiql-css` fixes the root cause directly at the source code level.
+Without compression, networks choke on Tailwind HTML. With compression, servers waste millions of CPU cycles archiving data on-the-fly. Quiql CSS fixes the root cause directly at the source code level.
 
 At **1,000,000 page views per day** on an uncompressed MPA architecture (Laravel Blade, Shopify Liquid, WordPress), eliminating this raw textual waste saves:
 * **57.3 Terabytes** of raw network traffic per year.
 * **9,188 kWh of electricity** (enough to power an average residential apartment for 4 consecutive years).
 * **4,051 kg of CO₂ emissions** (equivalent to the carbon offset absorbed by 183 mature trees per year).
 
-**Summary:** `quiql-css` proves that the most sustainable code is efficient by design. Instead of spending datacenter and mobile hardware energy on redundant *compress-on-server → decompress-on-client* cycles, we simply eliminate the garbage before it hits the engine.
+**Summary:** Quiql CSS proves that the most sustainable code is efficient by design. Instead of spending datacenter and mobile hardware energy on redundant *compress-on-server → decompress-on-client* cycles, we simply eliminate the garbage before it hits the engine.
 
 ## 📊 Syntax Cheatsheet (Unique Architecture Tokens)
 
@@ -112,7 +116,7 @@ If an element is not present in the official dictionary, its name must be writte
 | Hidden | `hid` | Visible | `vis` |
 | Full-width | `full` | Reverse | `rev` |
 | Small | `sm` | Medium | `md` |
-| Large `lg` | Extra Large | `xl` |
+| Large | `lg` | Extra Large | `xl` |
 
 ## 📜 The Quiql CSS Manifest (11 Core Rules)
 
@@ -579,6 +583,8 @@ In each row, points `0`, `1`, and `2` are distributed strictly as ranks without 
 | **14** | **Ease of Onboarding (Low Learning Curve)** | **2** | 1 | 0 |
 | **15** | **AI / LLM Friendliness (Zero-Context Generation)** | **2** | 1 | 0 |
 | | **Total Score (Out of 30 Possible)** | **12** | **15** | **18** |
+
+> *Note: This matrix reflects the **current early RFC stage** (zero build tools). Once the official Stylelint plugins, Vite/PostCSS compiler, and broader ecosystem adoption arrive, Quiql's scores in tooling- and adoption-dependent categories (#5, #11, #14, #15) are expected to rise.*
 
 ## 🔮 Future Ecosystem: SPA Toolchain Roadmap (Vite / PostCSS)
 

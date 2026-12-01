@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 580" width="1060" height="580" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1060" y2="580" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="tier1" x1="100" y1="110" x2="960" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="tier2" x1="208" y1="216" x2="852" y2="312" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="tier3" x1="316" y1="322" x2="744" y2="418" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="tier4" x1="432" y1="428" x2="628" y2="524" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#991B1B"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1060" height="580" rx="16" fill="url(#bgGrad)"/>
+  <rect x="1" y="1" width="1058" height="578" rx="15" stroke="#1E293B" stroke-width="2"/>
+
+  <text x="530" y="50" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" letter-spacing="0.5">
+    EcoDev Priority Pyramid
+  </text>
+  <text x="530" y="76" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="500">
+    Ranked by the number of people affected by a single product's code
+  </text>
+
+  <polygon points="107.4,110 952.6,110 854.6,206 205.4,206" fill="url(#tier1)" stroke="#34D399" stroke-width="1.5"/>
+  <text x="530" y="138" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" letter-spacing="0.5">
+    1. THE ENVIRONMENT
+  </text>
+  <text x="530" y="161" text-anchor="middle" fill="#A7F3D0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">
+    Global Scale (8+ Billion People)
+  </text>
+  <text x="530" y="183" text-anchor="middle" fill="#ECFDF5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">
+    Less Uncacheable Traffic • Fewer Server CPU Cycles • Lower CO₂
+  </text>
+
+  <polygon points="215.6,216 844.4,216 746.4,312 313.6,312" fill="url(#tier2)" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="530" y="244" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" letter-spacing="0.5">
+    2. USERS
+  </text>
+  <text x="530" y="267" text-anchor="middle" fill="#BAE6FD" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">
+    Product Audience (Thousands to Millions)
+  </text>
+  <text x="530" y="289" text-anchor="middle" fill="#E0F2FE" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">
+    Lighter DOM in RAM • Higher INP • Better Battery
+  </text>
+
+  <polygon points="323.8,322 736.2,322 638.2,418 421.8,418" fill="url(#tier3)" stroke="#64748B" stroke-width="1.5"/>
+  <text x="530" y="350" text-anchor="middle" fill="#F8FAFC" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" letter-spacing="0.5">
+    3. THE BUSINESS
+  </text>
+  <text x="530" y="373" text-anchor="middle" fill="#94A3B8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">
+    Company Staff (Dozens to Hundreds)
+  </text>
+  <text x="530" y="395" text-anchor="middle" fill="#CBD5E1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">
+    Lower CDN Bills • Better SEO • Faster TTM
+  </text>
+
+  <polygon points="432,428 628,428 530,524" fill="url(#tier4)" stroke="#F87171" stroke-width="1.5"/>
+  <text x="530" y="453" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="800" letter-spacing="0.3">
+    4. DEVELOPERS
+  </text>
+  <text x="530" y="473" text-anchor="middle" fill="#FECACA" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700">
+    Team (A Few)
+  </text>
+  <text x="530" y="492" text-anchor="middle" fill="#FEE2E2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="500">
+    DX
+  </text>
+
+  <text x="530" y="558" text-anchor="middle" fill="#64748B" font-family="monospace" font-size="12">
+    Quiql CSS Architecture • Quick eQuals Quality (https://github.com/quiql/css)
+  </text>
+</svg>
